@@ -1,39 +1,6 @@
-# Search and user-triggered fetches: yes. Model training: no (client can opt in).
-User-Agent: *
+# Erythro template / portfolio demo — closed from search indexing by default.
+# Allow crawl so bots can read the noindex meta / X-Robots-Tag (Disallow would hide noindex).
+# When the client goes live on their own domain, remove noindex and follow ai-search-visibility.
+User-agent: *
 Allow: /
 Disallow: /api/
-
-User-Agent: OAI-SearchBot
-Allow: /
-Disallow: /api/
-
-User-Agent: ChatGPT-User
-Allow: /
-Disallow: /api/
-
-User-Agent: Claude-SearchBot
-Allow: /
-Disallow: /api/
-
-User-Agent: Claude-User
-Allow: /
-Disallow: /api/
-
-User-Agent: PerplexityBot
-Allow: /
-Disallow: /api/
-
-User-Agent: GPTBot
-Disallow: /
-
-User-Agent: ClaudeBot
-Disallow: /
-
-User-Agent: Google-Extended
-Disallow: /
-
-User-Agent: Applebot-Extended
-Disallow: /
-
-Host: https://example.erythro.ai
-Sitemap: https://example.erythro.ai/sitemap.xml

@@ -1,34 +1,6 @@
-User-Agent: *
+# Erythro template / portfolio demo — closed from search indexing by default.
+# Allow crawl so bots can read the noindex meta / X-Robots-Tag (Disallow would hide noindex).
+# When the client goes live on their own domain, remove noindex and follow ai-search-visibility.
+User-agent: *
 Allow: /
 Disallow: /api/
-
-User-Agent: GPTBot
-Content-Signal: ai-train=no, search=yes, ai-input=yes
-Allow: /
-
-User-Agent: ChatGPT-User
-Content-Signal: ai-train=no, search=yes, ai-input=yes
-Allow: /
-
-User-Agent: ClaudeBot
-Content-Signal: ai-train=no, search=yes, ai-input=yes
-Allow: /
-
-User-Agent: anthropic-ai
-Content-Signal: ai-train=no, search=yes, ai-input=yes
-Allow: /
-
-User-Agent: Google-Extended
-Content-Signal: ai-train=no, search=yes, ai-input=yes
-Allow: /
-
-User-Agent: Applebot-Extended
-Content-Signal: ai-train=no, search=yes, ai-input=yes
-Allow: /
-
-User-Agent: PerplexityBot
-Content-Signal: ai-train=no, search=yes, ai-input=yes
-Allow: /
-
-Host: https://example.erythro.ai
-Sitemap: https://example.erythro.ai/sitemap.xml

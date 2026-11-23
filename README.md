@@ -2,6 +2,12 @@
 
 Reusable site starters for fast client deploys. Each folder is a self-contained Next.js app you can copy into a new repo.
 
+## Demo noindex (default)
+
+Templates and demos on `*.erythro.ai` stay **closed from search indexing** (`noindex` meta + `X-Robots-Tag`, empty sitemap). Agent rule: `AGENTS.md` and `.cursor/rules/demo-noindex.mdc`.
+
+Open indexing only when the client goes live on their own domain — then use each template’s `ai-search-visibility` skill.
+
 | Template | Use when |
 |---|---|
 | [**AI Smart Card**](./ai-smart-card) (`ai-smart-card`) | Scroll-assembled product landing (ORA 60A pattern): GSAP pin/scrub frames, phone hero clip, i18n EN/RU/HE/AR + RTL, WhatsApp demo card with ad-source tagging, lead form → n8n, Vercel Analytics + GA4 + Meta Pixel, OG cards, Vercel + `*.erythro.ai` |

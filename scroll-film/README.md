@@ -57,6 +57,6 @@ npm run dev     # http://localhost:3200
 
 - Fonts via `@fontsource/*` — **not** `next/font/google` (Next 15.5 flake on Vercel).
 - `.gitignore` uses `/Video/` and `/Foto/` (masters stay local); web cuts in `public/` are committed — Vercel serves only git.
-- Ship `/robots.txt` (search bots yes, training bots no), `/llms.txt`, `/sitemap.xml`, OG image, Vercel Analytics + Speed Insights,
+- Ship demo noindex (`/robots.txt` without Sitemap, empty `sitemap.ts`, `X-Robots-Tag`), `/llms.txt`, OG image, Vercel Analytics + Speed Insights. Open indexing only on the client’s own domain (then search yes / training no via `ai-search-visibility`),
   GA4 and the Meta Pixel. AI search visibility: skill `ai-search-visibility` (`.claude/skills/…`, same under `.agents`, `.cursor`, `.grok`).
 - Checklist and deploy steps: [`SITE.md`](SITE.md). Before a deploy: `npm run preflight` (advisory, compares with this template).

@@ -22,6 +22,20 @@ Official-docs-only playbook. No separate “GEO-SEO” stack: Google says AI Ove
 
 ## Non-negotiables
 
+## Erythro demo / template default (overrides open indexing)
+
+**Portfolio demos and template deploys on `*.erythro.ai` (and Vercel previews) stay `noindex`.** Do not apply the open-index checklist below to those hosts.
+
+Required while still a demo:
+- `metadata.robots = { index: false, follow: false }`
+- `X-Robots-Tag: noindex, nofollow`
+- `public/robots.txt` without `Sitemap:` (Allow crawl so bots can see noindex)
+- `app/sitemap.ts` returns `[]`
+
+Rule files: `.cursor/rules/demo-noindex.mdc`, template `AGENTS.md`, repo `AGENTS.md`.
+
+Only after the client goes live on **their own production domain** remove noindex and follow the rest of this skill.
+
 1. **Bot access first.** Good content that crawlers cannot fetch is never cited.
 2. **Do not invent AI-only files as requirements.** Google advises against AI-specific markup such as mandatory `llms.txt` / special schema. Optional discovery assets are fine; do not sell them as required for AI Overviews.
 3. **Split search bots vs training bots.** Blocking “all AI bots” often kills ChatGPT/Claude/Perplexity search visibility.

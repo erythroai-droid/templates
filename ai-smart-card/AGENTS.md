@@ -2,6 +2,12 @@
 
 Shared entry for Cursor, Claude, Gemini/Antigravity, Grok, and any other agent that reads `AGENTS.md`.
 
+## Demo noindex (mandatory)
+
+This template ships **closed from search indexing** (`robots: noindex`, `X-Robots-Tag`, empty sitemap, demo `robots.txt`). Rule: `.cursor/rules/demo-noindex.mdc`. Repo-wide: `../AGENTS.md`.
+
+Open indexing only on the client’s own production domain — then follow `ai-search-visibility`. Never index `*.erythro.ai` demos.
+
 ## Skills (auto-discover)
 
 | Skill | Paths | Use when |
@@ -14,4 +20,4 @@ Short pointers: `CLAUDE.md`, `GEMINI.md` (Antigravity also loads `.agents/` + th
 
 ## Stack reminders
 
-See `README.md` and `SITE.md`. Do not regress fonts, `.has-vbg` panels, `/Video/` gitignore, or shipping robots/llms/sitemap/OG/analytics.
+See `README.md` and `SITE.md`. Do not regress fonts, `.has-vbg` panels, `/Video/` gitignore, demo noindex defaults, or shipping llms/OG/analytics.

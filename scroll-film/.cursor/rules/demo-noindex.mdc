@@ -1,0 +1,25 @@
+---
+description: Portfolio/template demos stay closed from search indexing until client domain go-live
+alwaysApply: true
+---
+
+# Demo noindex (all templates)
+
+Erythro templates and demos on `*.erythro.ai` / Vercel preview URLs ship **closed from search indexing**.
+
+## Required defaults (do not regress)
+
+1. `metadata.robots = { index: false, follow: false }` in `app/layout.tsx`
+2. `X-Robots-Tag: noindex, nofollow` on `/:path*` in `next.config.mjs` `headers()`
+3. `public/robots.txt` — Allow crawl (so bots can see noindex), **no** `Sitemap:` line, comment that this is a demo
+4. `app/sitemap.ts` returns `[]`
+
+## When to open indexing
+
+Only after the client goes live on **their own production domain** (not `*.erythro.ai`). Then:
+
+- Remove the noindex meta and `X-Robots-Tag`
+- Restore a real `robots.txt` + sitemap
+- Follow skill `ai-search-visibility`
+
+Do not index portfolio demos, template previews, or ad-traffic studio frames under Erythro hosts.
